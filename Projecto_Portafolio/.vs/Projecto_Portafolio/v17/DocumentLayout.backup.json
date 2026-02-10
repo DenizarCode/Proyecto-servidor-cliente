@@ -1,14 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Denizar\\Desktop\\Projecto_Portafolio\\",
+  "WorkspaceRootPath": "C:\\Users\\Denizar\\Desktop\\Proyecto portafolio Cliente y servidor\\Projecto_Portafolio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9C9B9EE7-41D8-4CE8-9EE5-FE64B25F1F1D}|Projecto_Portafolio\\CapaGrafica.csproj|c:\\users\\denizar\\desktop\\projecto_portafolio\\projecto_portafolio\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9C9B9EE7-41D8-4CE8-9EE5-FE64B25F1F1D}|Projecto_Portafolio\\CapaGrafica.csproj|c:\\users\\denizar\\desktop\\proyecto portafolio cliente y servidor\\projecto_portafolio\\projecto_portafolio\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C9B9EE7-41D8-4CE8-9EE5-FE64B25F1F1D}|Projecto_Portafolio\\CapaGrafica.csproj|solutionrelative:projecto_portafolio\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9C9B9EE7-41D8-4CE8-9EE5-FE64B25F1F1D}|Projecto_Portafolio\\CapaGrafica.csproj|C:\\Users\\Denizar\\Desktop\\Projecto_Portafolio\\projecto_portafolio\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{9C9B9EE7-41D8-4CE8-9EE5-FE64B25F1F1D}|Projecto_Portafolio\\CapaGrafica.csproj|C:\\Users\\Denizar\\Desktop\\Proyecto portafolio Cliente y servidor\\Projecto_Portafolio\\projecto_portafolio\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{9C9B9EE7-41D8-4CE8-9EE5-FE64B25F1F1D}|Projecto_Portafolio\\CapaGrafica.csproj|solutionrelative:projecto_portafolio\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2D9B6B9-9985-4E81-969B-CC919A3BA530}|CapaEntidades\\CapaEntidades.csproj|c:\\users\\denizar\\desktop\\proyecto portafolio cliente y servidor\\projecto_portafolio\\capaentidades\\clscategoriavideojuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2D9B6B9-9985-4E81-969B-CC919A3BA530}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\clscategoriavideojuegos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 259,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,11 +34,24 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClsCategoriaVideojuegos.cs",
+              "DocumentMoniker": "C:\\Users\\Denizar\\Desktop\\Proyecto portafolio Cliente y servidor\\Projecto_Portafolio\\CapaEntidades\\ClsCategoriaVideojuegos.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\ClsCategoriaVideojuegos.cs",
+              "ToolTip": "C:\\Users\\Denizar\\Desktop\\Proyecto portafolio Cliente y servidor\\Projecto_Portafolio\\CapaEntidades\\ClsCategoriaVideojuegos.cs",
+              "RelativeToolTip": "CapaEntidades\\ClsCategoriaVideojuegos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T02:04:03.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MenuPrincipal.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Denizar\\Desktop\\Projecto_Portafolio\\Projecto_Portafolio\\MenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Denizar\\Desktop\\Proyecto portafolio Cliente y servidor\\Projecto_Portafolio\\Projecto_Portafolio\\MenuPrincipal.cs",
               "RelativeDocumentMoniker": "Projecto_Portafolio\\MenuPrincipal.cs",
-              "ToolTip": "C:\\Users\\Denizar\\Desktop\\Projecto_Portafolio\\Projecto_Portafolio\\MenuPrincipal.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\Denizar\\Desktop\\Proyecto portafolio Cliente y servidor\\Projecto_Portafolio\\Projecto_Portafolio\\MenuPrincipal.cs [Dise\u00F1o]",
               "RelativeToolTip": "Projecto_Portafolio\\MenuPrincipal.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-24T02:02:57.028Z",
@@ -44,11 +61,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MenuPrincipal.cs",
-              "DocumentMoniker": "C:\\Users\\Denizar\\Desktop\\Projecto_Portafolio\\Projecto_Portafolio\\MenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Denizar\\Desktop\\Proyecto portafolio Cliente y servidor\\Projecto_Portafolio\\Projecto_Portafolio\\MenuPrincipal.cs",
               "RelativeDocumentMoniker": "Projecto_Portafolio\\MenuPrincipal.cs",
-              "ToolTip": "C:\\Users\\Denizar\\Desktop\\Projecto_Portafolio\\Projecto_Portafolio\\MenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Denizar\\Desktop\\Proyecto portafolio Cliente y servidor\\Projecto_Portafolio\\Projecto_Portafolio\\MenuPrincipal.cs",
               "RelativeToolTip": "Projecto_Portafolio\\MenuPrincipal.cs",
-              "ViewState": "AgIAAL8AAAAAAAAAAAAswNAAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwH0AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-24T03:34:10.644Z",
               "EditorCaption": ""
